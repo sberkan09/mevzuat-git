@@ -3094,6 +3094,35 @@
         "table"
       ],
       "notes": []
+    },
+    {
+      "kind": "kanun",
+      "number": "7599",
+      "kabul_date": "2026-12-03",
+      "title": "Yenilenebilir Enerji Kaynaklarının Elektrik Enerjisi Üretimi Amaçlı Kullanımına İlişkin Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun",
+      "rg": {
+        "date": "2026-12-10",
+        "number": "33456",
+        "index_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210.htm",
+        "text_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm",
+        "source": "resmigazete.gov.tr"
+      },
+      "affected_articles": [
+        "32"
+      ],
+      "markers": [],
+      "footnotes": [],
+      "effective": [
+        {
+          "articles": "11 inci maddesi",
+          "effective": "2027 yılı ve izleyen vergilendirme dönemlerinde elde edilen kazançlara, özel hesap dönemine tabi olan kurumların ise 2027 yılında başlayan özel hesap dönemi ve izleyen vergilendirme dönemlerinde elde edilen kazançlarına uygulanmak üzere yayımı tarihinde"
+        }
+      ],
+      "seen_in": [],
+      "notes": [
+        "added from the Resmî Gazete text by the weekly scan; not yet in the mevzuat.gov.tr consolidated text (no marker/footnote/table evidence)",
+        "7599/11: 32 nci maddenin sekizinci fıkrasına ibare eklenmiştir"
+      ]
     }
   ]
 }
